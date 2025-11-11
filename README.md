@@ -26,7 +26,7 @@ MySql server installed, also changed bind address to 0.0.0.0
 
 ![alt text](<screenshots/shell connection to mysql.png>)
 
-Managed Azure creation:
+Managed Azure creation: please note multiple deployment failures as only specific regions were available for successful deployment.
 
 ![alt text](<screenshots/managed/Azure creation.png>)
 
@@ -35,7 +35,8 @@ Managed Azure creation:
 ![alt text](screenshots/managed/creation.png)
 
 
-##Loom demo: https://www.loom.com/share/8aa22dacb8984133a6cc15929e85075a
+
+## Loom demo: https://www.loom.com/share/8aa22dacb8984133a6cc15929e85075a
 
 
 Python output:
