@@ -1,11 +1,11 @@
-# HHA504_mysql_vm_vs_managed My Sql Deployment
+# HHA504_mysql_vm_vs_managed MySQL Deployment
 
 Cloud Provider and Regions:
 
 Google GCP 
-Resources deployed: Google GCP Virtual Machine as well as 
+Resources deployed: Google GCP Virtual Machine  
 
-Azure Database for MySQL Flexible Server Region us-central1-a
+Managed MySql Azure Database for MySQL Flexible Server was deplyed using Region us-central1-a
 
 
 
@@ -33,6 +33,9 @@ Managed Azure creation:
 ![alt text](<screenshots/managed/Screenshot 2025-11-08 175018.png>)
 
 ![alt text](screenshots/managed/creation.png)
+
+
+##Loom demo: https://www.loom.com/share/8aa22dacb8984133a6cc15929e85075a
 
 
 Python output:
